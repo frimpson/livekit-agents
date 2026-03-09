@@ -1,0 +1,39 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Project Structure Guide
+
+This project is a Python-based implementation of AI agents using LiveKit for real-time communication. Here's a guide to the main components:
+
+## Core Components
+
+- `agents/` - Contains AI agent implementations, with the main agent in `immytalk_gemini.py`
+- `KMS/` - Key Management System for handling API keys and secrets
+- `prompts/` - AI prompt templates used by the agents
+- `utils/` - Utility functions and helper code
+
+## Configuration
+
+The project uses environment variables for configuration, stored in `.env`. Required variables:
+- `LIVEKIT_API_KEY`
+- `LIVEKIT_API_SECRET`
+- `LIVEKIT_HOST`
+- `GOOGLE_API_KEY`
+
+## Dependencies
+
+Key dependencies are listed in `requirements.txt`, including:
+- python-dotenv
+- aiohttp
+- livekit-agents
+- livekit-plugins
+- google-genai
+- typing-extensions
+
+## Getting Started
+
+1. Set up environment variables in `.env`
+2. Install dependencies using `pip install -r requirements.txt`
+3. Main agent implementation is in `agents/immytalk_gemini.py`

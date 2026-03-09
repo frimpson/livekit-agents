@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  livekit-agent:
+    build: .
+    image: livekit-agent:latest
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Uncomment if you want to mount local code for development
+    # volumes:
+    #   - .:/home/appuser
+    # command: ["python", "agents/immytalk_gemini.py"] 

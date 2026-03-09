@@ -1,0 +1,39 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# API Integration Guide
+
+## LiveKit Integration
+
+The project uses LiveKit for real-time communication. Key components:
+
+- LiveKit server instance required
+- API credentials needed:
+  - `LIVEKIT_API_KEY`
+  - `LIVEKIT_API_SECRET`
+  - `LIVEKIT_HOST`
+
+## Google AI Integration
+
+The project uses Google's Gemini AI model:
+
+- Requires `GOOGLE_API_KEY` in environment variables
+- Main integration in `agents/immytalk_gemini.py`
+- Uses `google-genai` SDK for interactions
+
+## Key Management
+
+API keys and secrets are managed through:
+
+- Environment variables in `.env`
+- KMS system in the `KMS/` directory
+- Never commit sensitive credentials to version control
+
+## Error Handling
+
+- Implement proper error handling for API calls
+- Handle rate limiting and timeouts
+- Log API interactions for debugging
+- Implement retry mechanisms for failed requests
